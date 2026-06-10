@@ -143,7 +143,7 @@ titanic-survival-prediction/
 ## 🙋‍♂️ Author
 
 **Your Name**
-- GitHub: [@Jahangir Ali](https://github.com/jahangir-zahid)
+- GitHub: [Jahangir Ali](https://github.com/jahangir-zahid)
 - LinkedIn: [Jahangir Ali](https://www.linkedin.com/in/jahangir-ali-51b8a036b/)
 
 ---
