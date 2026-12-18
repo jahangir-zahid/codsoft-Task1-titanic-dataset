@@ -321,10 +321,10 @@ Building intelligent solutions, exploring data, and learning Machine Learning th
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,40:0369a1,75:0c4a6e,100:020617&height=140&section=footer" width="100%"/>
 
-**🚢 Explore the Past. Analyze the Data. Predict the Future.**
+** Explore the Past. Analyze the Data. Predict the Future.**
 
 *Made with by Jahangir Ali*
 
-⭐ If you found this project interesting, consider giving it a star!
+If you found this project interesting, consider giving it a star!
 
 </div>
