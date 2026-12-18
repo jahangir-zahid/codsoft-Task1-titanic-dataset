@@ -323,7 +323,7 @@ Building intelligent solutions, exploring data, and learning Machine Learning th
 
 **🚢 Explore the Past. Analyze the Data. Predict the Future.**
 
-*Made with ❤️ by Jahangir Ali*
+*Made with by Jahangir Ali*
 
 ⭐ If you found this project interesting, consider giving it a star!
 
