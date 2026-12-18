@@ -315,8 +315,6 @@ Building intelligent solutions, exploring data, and learning Machine Learning th
 
 </div>
 
----
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,40:0369a1,75:0c4a6e,100:020617&height=140&section=footer" width="100%"/>
