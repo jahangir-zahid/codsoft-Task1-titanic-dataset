@@ -25,8 +25,6 @@
 
 </div>
 
----
-
 ## 🌊 Project Overview
 
 The sinking of the RMS Titanic is one of the most infamous maritime disasters in history.
