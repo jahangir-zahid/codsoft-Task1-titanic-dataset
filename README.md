@@ -42,8 +42,6 @@ Developed as **Task 1 of the CodSoft Data Science Internship**, this project exp
 - Compare model performance using accuracy.
 - Identify the best-performing prediction model.
 
----
-
 ## 📁 Dataset Information
 
 **Dataset:** Titanic-Dataset.csv
