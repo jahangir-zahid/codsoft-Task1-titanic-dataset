@@ -33,8 +33,6 @@ This project uses passenger information such as age, gender, ticket class, and f
 
 Developed as **Task 1 of the CodSoft Data Science Internship**, this project explores historical passenger data and applies different classification algorithms to identify survival patterns.
 
----
-
 ## 🎯 Project Objective
 
 - Analyze Titanic passenger information.
