@@ -76,8 +76,6 @@ Developed as **Task 1 of the CodSoft Data Science Internship**, this project exp
 | `Cabin` | Cabin number |
 | `Embarked` | Port of embarkation (C, Q, S) |
 
----
-
 ## 🛠️ Technologies Used
 
 <div align="center">
@@ -92,8 +90,6 @@ Developed as **Task 1 of the CodSoft Data Science Internship**, this project exp
 | Scikit-learn | Machine Learning |
 
 </div>
-
----
 
 ## ⚙️ Installation & Setup
 
@@ -120,8 +116,6 @@ pip install pandas numpy matplotlib seaborn scikit-learn
 ```bash
 python titanic_survival_prediction.py
 ```
-
----
 
 ## 🔄 Machine Learning Workflow
 
@@ -163,8 +157,6 @@ python titanic_survival_prediction.py
                   ▼
           🏆 Best Model
 ```
-
----
 
 ## 🤖 Machine Learning Models & Results
 
