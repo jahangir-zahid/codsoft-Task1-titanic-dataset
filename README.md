@@ -1,5 +1,3 @@
-
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0c4a6e,70:0369a1,100:38bdf8&height=220&section=header&text=TITANIC%20SURVIVAL&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=A%20Machine%20Learning%20Classification%20Project&descSize=16&descAlignY=60" width="100%"/>
