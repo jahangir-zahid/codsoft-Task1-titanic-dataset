@@ -1,4 +1,4 @@
-# 🚢 Titanic Survival 
+# 🚢 Titanic 
 
 <div align="center">
 
