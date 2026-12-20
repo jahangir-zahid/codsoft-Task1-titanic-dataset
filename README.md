@@ -176,8 +176,6 @@ Among the three evaluated models, Random Forest achieved the highest accuracy on
 
 It was selected as the best-performing model based on the reported accuracy results.
 
----
-
 ## 📊 Data Visualizations
 
 The project includes multiple visualizations to understand passenger survival patterns and model performance.
@@ -203,8 +201,6 @@ Identifies which passenger features contributed most to the Random Forest model'
 | 🥉 3 | Age | Medium |
 | 4 | Pclass | Medium |
 
----
-
 ## 💡 Key Findings
 
 - **Gender:** Female passengers had significantly higher survival rates.
@@ -212,8 +208,6 @@ Identifies which passenger features contributed most to the Random Forest model'
 - **Fare:** Passenger fare showed a relationship with survival outcomes.
 - **Age:** Children generally had higher survival rates.
 - **Model Performance:** Random Forest achieved the highest accuracy among the evaluated models.
-
----
 
 ## 📂 Project Structure
 
@@ -233,8 +227,6 @@ titanic-survival-prediction/
 └── README.md
 ```
 
----
-
 ## 📸 Project Visualizations
 
 Add your generated charts here to make the repository more visually engaging.
@@ -251,8 +243,6 @@ Add your generated charts here to make the repository more visually engaging.
 
 ![Feature Importance](feature_importance.png)
 
----
-
 ## 📚 What I Learned
 
 Through this project, I gained practical experience in:
@@ -265,8 +255,6 @@ Through this project, I gained practical experience in:
 - Comparing model performance.
 - Understanding feature importance and prediction results.
 
----
-
 ## 🏁 Conclusion
 
 This Titanic Survival Prediction project demonstrates how Machine Learning can be applied to historical passenger data to identify patterns and predict survival outcomes.
@@ -274,8 +262,6 @@ This Titanic Survival Prediction project demonstrates how Machine Learning can b
 By implementing Logistic Regression, Decision Tree, and Random Forest classifiers, the project provided practical experience in the complete Machine Learning workflow, from data preprocessing to model evaluation.
 
 It was an important step in strengthening my foundation in Data Science and Machine Learning.
-
----
 
 ## 👨‍💻 Developer
 
